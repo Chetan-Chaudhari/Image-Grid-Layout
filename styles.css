@@ -1,0 +1,23 @@
+html,
+body {
+  height: 100%;
+}
+.wrapper {
+  height: 100%;
+  margin: auto;
+  width: fit-content;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(9, 1fr);
+  align-content: center;
+  gap: 8px;
+}
+
+.rectangle {
+  grid-row: span 2;
+}
+
+img {
+  width: 200px;
+  height: 200px;
+}
